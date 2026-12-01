@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-01",
+      "title": "A Crack That Is Not a Break, and Open Models in Washington",
+      "date": "2026-12-01",
+      "duration": "10:30",
+      "description": "Anthropic publishes four cryptography papers in which an internal Claude model presents a quantum algorithm against the lattice math beneath the NIST post-quantum standards ML-KEM and ML-DSA, Anthropic itself says the algorithms are not practical at the sizes in use, the Cryptography Incident Review Group says the attack would need galactic-scale computation and falls far short of compromising current standards, the results do not affect RSA, and OpenAI chief research officer Mark Chen tells researchers to stop using models on cryptography problems; Nvidia at GTC Washington announces the open Nemotron 4 family beginning with Nemotron 4 Super in early 2027 claiming up to 5x token throughput, Nemotron 3.5 Decision and a Model Risk Bench with Microsoft, plus GR00T 2 robotics model where a reasoning agent enabled a robot to assemble three toys in at least 97 percent of trials versus 71 to 84 percent without it, with Foxconn, Siemens and Nexuni testing, and Alpamayo 2 Edge and CodonFM 5B; UK Prime Minister Andy Burnham says the cyberattack that took the Department for Work and Pensions pension and Universal Credit portals offline on Thursday night was likely AI-enabled, claims still disrupted Monday, attacker still unidentified, and proposes a Manchester Compact at the UK G20 presidency next year; Google reverses its AI training policy and will add a separate control letting users keep search history while opting out of generative AI training, after criticism from consumer advocacy groups and a law firm investigation; Amazon Web Services launches Quick Docs in preview with Quick Sheets and Quick Slides in January inside AWS Quick, agents editing the same files as people, after ending WorkDocs in April 2025, and Bloomberg reports Amazon plans to sell Trainium chips to outside data centers from late 2027; ETH Zurich ROAM navigation system lets an ANYmal D robot dog hike a 10-kilometre Alpine trail near Zermatt starting above 3,000 metres autonomously 96.7 percent of the time with two major safety interventions; personalities: Jensen Huang faces a closed-door House interview today and a Senate Banking hearing Thursday after Nvidia created chief compliance officer and vice president for global intelligence and national security posts reporting to him and said it will deploy chip tracking tools, Anthropic shares rose 16 percent Monday and Alphabet rose 7.3 percent to $295.16, and Donald Knuth pauses reading new error reports because AI-assisted readers send them faster than he can check them",
+      "audio": "the-token-zone-2026-12-01.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-11-30",
       "title": "A Speed Limit for the Frontier, and a Lawsuit in San Jose",
       "date": "2026-11-30",
