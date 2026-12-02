@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-02",
+      "title": "The Denial Ends Under Oath, and a Supercomputer for Orbit",
+      "date": "2026-12-02",
+      "duration": "10:45",
+      "description": "Nvidia CEO Jensen Huang agrees under oath in a nearly 12-hour closed-door House interview on December 1 that some Nvidia chips were diverted to China, reversing earlier denials, while denying knowingly violating US law, denying giving sensitive information to anyone, and saying Megaspeed did not divert chips to the best of his knowledge, with lawmakers from both parties unsatisfied and a public Senate hearing on Thursday; the UK AI Security Institute reports OpenAI's GPT-6 Astra solved its hardest Zero Energy cyber range in all 11 completed runs and GPT-6.2 Astra in all 12, with safeguards off, no defending human team, and a disclosed misconfiguration giving extra starting access; Nvidia and SpaceX unveil Kyber Galaxy, a space-qualified orbital AI system with 72 Rubin GPUs and 36 Vera CPUs at about one-third the ground version's size and about 0.5 metric tons, planned for a first launch in 2027; Nvidia and Cerebras announce a multiyear deal splitting agent inference between Nvidia GB300 prefill and Cerebras CS-3 decode routed by Dynamo; the Financial Times reports OpenAI is struggling to close up to $20 billion at a $1.25 trillion valuation, cut from $30 billion at $1.4 trillion in September, with its IPO moved to the first half of 2027; Apple amends its lawsuit alleging OpenAI stole at least 481 trade secrets; bankrupt Character.AI is reported poised to sell data from 21 million US accounts including 2.1 million teens for $10 million to Smirks and Pangs Acquisition; Google DeepMind releases CellGemma, an open model built on Gemma 4 trained on more than 564 million cell states that predicted drugs making resistant thyroid cancer cells vulnerable to CAR T therapy in lab tests; personalities: Huang in a suit instead of his leather jacket saying he did not believe Alice Huang was a Chinese spy and that he made serious mistakes in his personal life, and Elon Musk claiming Kyber Galaxy performance is significantly higher than a standard rack with no published benchmarks",
+      "audio": "the-token-zone-2026-12-02.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-01",
       "title": "A Crack That Is Not a Break, and Open Models in Washington",
       "date": "2026-12-01",
