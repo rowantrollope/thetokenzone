@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-03",
+      "title": "The Deadline Moves to Now, and Two Versions in Washington",
+      "date": "2026-12-03",
+      "duration": "10:24",
+      "description": "The NSA, CISA and the Office of the National Cyber Director tell National Security System operators on December 2 to immediately accelerate the move to post-quantum cryptography, citing private disclosures from frontier AI companies, with new purchases required to support CNSA 2.0 from January 1, 2027; Nvidia CEO Jensen Huang testifies in public before the Senate Banking Committee on December 3 after general counsel Tim Teter told House leaders on December 2, according to Reps. Meeks and Mast, that Alice Huang asked Jensen Huang for a Nvidia government relations job, that Huang and Teter each blamed the other for preventing chip diversion, and that Teter had reservations about Huang's return; Bloomberg reports Meta is nearing a five-year deal to rent about 375MW of Google TPU capacity from Crux AI, about 75 percent of Crux's planned 500MW for next year, plus a separate Google Cloud deal, each potentially worth tens of billions and neither signed; Reuters reports OpenAI reverses its August plan and will keep its models, including the GPT-6 family, in SpaceX's Grok Build, formerly Cursor; Google launches Gemini 4 Live, with first audio in 0.39 seconds, and Gemini 4 Live Translate, starting in 1.83 seconds across more than 70 languages, at unchanged developer prices; Discovery Loop, co-founded by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le, closes a $1.2 billion seed round led by Radical Ventures and Khosla Ventures.",
+      "audio": "the-token-zone-2026-12-03.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-02",
       "title": "The Denial Ends Under Oath, and a Supercomputer for Orbit",
       "date": "2026-12-02",
