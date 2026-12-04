@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-04",
+      "title": "The Pause, and Three Hours Before the Senate",
+      "date": "2026-12-04",
+      "duration": "10:01",
+      "description": "Sources report the NSA asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating with the agency, while the Financial Times reports their unpublished breakthroughs prompted the December 2 alert and did not compromise RSA-2048; Nvidia CEO Jensen Huang testified for more than three hours before the Senate Banking Committee on December 3, admitting he believed computers with Nvidia chips were being smuggled into China, denying selling to a customer he believed would divert chips, and citing three new compliance posts, as senators vowed to continue investigating and authorized a subpoena for Commerce Secretary Howard Lutnick if he does not appear December 17; Reuters reports the White House AI task force met SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic and set December 31, 2026 for internal safety teams and external auditors and January 31, 2027 for board compliance reviews and minimum internal controls; Cognition raised more than $3 billion at a $78 billion valuation, triple its May valuation, saying its revenue run rate rose from about $900 million in September to more than $1.4 billion; the Wall Street Journal reports OpenAI ended November at about $50 billion in annualized revenue, flat for two months and about 20 percent below its internal outlook; DeepSeek published a policy on December 3 setting three tiers across four risk areas for when open-weight release requires a documented safety margin; personalities: Tesla shareholders re-elected Musk, Denholm and Straubel with no SpaceX merger agreed, Anthropic joins the Nasdaq-100 on December 21, and Huang admitted he held a federal security clearance he did not disclose his affair on, while Nvidia issued faster-vesting stock grants after a 30 percent share fall",
+      "audio": "the-token-zone-2026-12-04.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-03",
       "title": "The Deadline Moves to Now, and Two Versions in Washington",
       "date": "2026-12-03",
