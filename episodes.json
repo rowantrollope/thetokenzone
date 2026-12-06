@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-06-sunday",
+      "title": "Sunday Summary: The Pause, and a Deadline Moved to Now",
+      "date": "2026-12-06",
+      "duration": "4:37",
+      "description": "Week in review: Anthropic CEO Dario Amodei delays the next model and proposes frontier legislation, OpenAI countersues Apple, Anthropic publishes four cryptography papers, Nvidia unveils open Nemotron models, Jensen Huang agrees under oath that Nvidia chips were diverted to China, Nvidia and SpaceX unveil Kyber Galaxy, the NSA accelerates post-quantum migration, Meta nears a deal to rent Google TPU capacity, Google launches Gemini 4 Live, the White House sets safety deadlines, Cognition raises more than $3 billion, and OpenAI revenue is reported flat; spotlight: the cryptography arc \u2014 Anthropic's internal Claude presents a quantum algorithm against ML-KEM and ML-DSA that Anthropic and the Cryptography Incident Review Group say is impractical and would need galactic-scale computation and does not affect RSA, the NSA, CISA and ONCD on December 2 cite private frontier disclosures to immediately accelerate post-quantum migration with CNSA 2.0 required from January 1, 2027, and sources report the NSA then asked OpenAI and Anthropic to pause cryptography research and limit work to a small agency-coordinating team, with the Financial Times reporting unpublished breakthroughs prompted the alert and did not compromise RSA-2048",
+      "audio": "the-token-zone-2026-12-06-sunday.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-04",
       "title": "The Pause, and Three Hours Before the Senate",
       "date": "2026-12-04",
