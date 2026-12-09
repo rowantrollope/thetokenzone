@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-09",
+      "title": "Two and a Half Billion Dollars of Servers, and a Law Microsoft Asked For",
+      "date": "2026-12-09",
+      "duration": "4:37",
+      "description": "The Justice Department unseals a superseding indictment charging three defendants, including a Chinese executive named Shuwei, with conspiring to divert about $2.5 billion of servers built around Nvidia chips to China via Megaspeed, with Nvidia not charged and cooperating; Microsoft president Brad Smith urges Congress to pass comprehensive AI safety legislation in the first half of 2027, including mandatory pre-release government evaluations, authority to halt or delay launches, and cloud know-your-customer rules; OpenAI details its coordinated response process using NemesIIS, a .NET flaw chain affecting Exchange Server and SharePoint Server found by Searchlight Cyber researcher Adam Kues with Codex and Daybreak models and now patched by Microsoft; Google launches Nano Banana 3, an image model that splits flat images into editable layers with hidden areas filled in and exports transparent images and editable vector files; Meta and four universities release Mini-Frontier-Lab, 29 open-ended AI research tasks where the best agent, Anthropic's Fable 5.2, reached the human expert bar in 3.4 percent of runs and all agents averaged 1.1 percent; robotics training-data startup Mecka raises $126 million at a $1.4 billion valuation led by Lightspeed; personalities: Donald Knuth, 89, suspends his roughly 60-year $2.56 book errata bounty after AI-generated error reports flooded his inbox and devotes his Christmas lecture to Claude.",
+      "audio": "the-token-zone-2026-12-09.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-08",
       "title": "The Strictest Limits Since the Nineties, and Agents That Travel",
       "date": "2026-12-08",
