@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-10",
+      "title": "A Dollar a Year at Nvidia, and a Quarter-Trillion Question in Shanghai",
+      "date": "2026-12-10",
+      "duration": "4:28",
+      "description": "Nvidia files its delayed quarterly report, says its disclosure controls were not effective as of October 25, doubles its risk factors to about 14 pages, cuts Jensen Huang's salary to $1 a year through fiscal 2028 with no cash bonuses or new stock awards after he forfeited about $189 million in unvested stock, and grants four senior executives $15 million each in retention stock; Reuters reports DeepSeek is targeting a valuation of about $250 billion in a Shanghai IPO with a filing by February 6, 2027 and a mid-2027 debut; Exa raises $500 million in a Series D led by Menlo Ventures at a $7 billion valuation and says it has passed $100 million in annual recurring revenue; Google makes its Gemini business agent available worldwide, with OpenAI models entering preview next week alongside Gemini and Claude and personal Minis task agents in private preview; University of Toronto doctoral student Nolan Koblischke uses Claude to find a candidate dwarf planet 700 to 900 kilometres wide beyond Neptune in public telescope data, independently found by an MIT team; Magic CEO Eric Steinberger lays off about a third of staff and turns down a $10 billion valuation to pivot to alignment, and Business Insider reports Anthropic briefly posted then deleted a $400,000-plus security job mentioning its in-house robot builds",
+      "audio": "the-token-zone-2026-12-10.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-09",
       "title": "Two and a Half Billion Dollars of Servers, and a Law Microsoft Asked For",
       "date": "2026-12-09",
