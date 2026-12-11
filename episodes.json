@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-11",
+      "title": "Anthropic Slows Itself Down, and Nvidia Keeps the Keys",
+      "date": "2026-12-11",
+      "duration": "4:32",
+      "description": "Anthropic updates its risk report on December 10, raising catastrophic misalignment risk from very low to low and automated AI research and development risk from low to uncertain, delays pretraining of its next frontier model until January 2027 and possibly longer, and moves more than 100 staff into alignment and security work; Nvidia chief executive Jensen Huang tells the House Intelligence Committee in a closed December 10 session that Nvidia chips have been diverted to China, and Nvidia announces it will retain ownership of Vera Rubin systems supplied to regional cloud providers and expand Fleet Intelligence location verification, which already covers more than 100,000 data center GPUs; OpenAI publishes CryoAnalysisBench, 100 cryo-electron microscopy tasks built with Ligo Biosciences, and reports GPT-6.2 Astra reconstructed three standard specimens to within 0.1 angstroms of deposited structures on OpenAI's own benchmark; Google DeepMind releases AlphaFold Kinome, built on AlphaFold 3, and publishes more than 150 million kinase signaling predictions across six species in the AlphaFold Database with EMBL-EBI, free for non-commercial research, with model weights held until peer review; Anthropic takes Claude Duet out of research preview and removes the waitlist for Pro, Max, Ultra and Team subscribers in more than 150 countries, excluding the European Economic Area, the UK and Switzerland, with Team plans switching on by default on December 17; personalities: Jensen Huang arrives at the Capitol flanked by police and a bodyguard and declines all reporter questions",
+      "audio": "the-token-zone-2026-12-11.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-10",
       "title": "A Dollar a Year at Nvidia, and a Quarter-Trillion Question in Shanghai",
       "date": "2026-12-10",
