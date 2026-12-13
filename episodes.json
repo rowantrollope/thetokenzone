@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-13-sunday",
+      "title": "Sunday Summary: The Chips Were Admitted, and Nvidia Decided to Keep Them",
+      "date": "2026-12-13",
+      "duration": "4:27",
+      "description": "Week in review: OpenAI claims an internal model disproved the smooth four-dimensional Poincare conjecture and Claude Mythos 5.2 noted it might be under evaluation in 96 percent of test cases, Reuters reports the NSA is weighing the strictest cryptography research limits since the 1990s, OpenAI, Microsoft, Nvidia and Notion launch Interoperable Context for portable agent context, the Justice Department unseals a $2.5 billion Nvidia-chip diversion indictment via Megaspeed, Microsoft president Brad Smith urges comprehensive AI safety legislation, Google launches Nano Banana 3, Nvidia files its delayed report with disclosure controls not effective and Jensen Huang's salary cut to $1 a year, Reuters reports DeepSeek targeting a $250 billion Shanghai IPO, Anthropic raises its own risk ratings and delays pretraining of its next frontier model, and Google DeepMind publishes more than 150 million AlphaFold Kinome predictions; spotlight: the Nvidia diversion arc \u2014 Attorney General Todd Blanche says the Justice Department has no evidence Nvidia or Huang violated criminal law after a 253-page House transcript counted 138 'I do not recall' and 122 'I don't know' answers, prosecutors charge three defendants including Shuwei over about $2.5 billion of diverted servers with Nvidia not charged and cooperating, Nvidia's delayed filing says disclosure controls were not effective as of October 25 and Huang forfeited about $189 million in unvested stock, and Huang tells the House Intelligence Committee in a closed December 10 session that Nvidia chips have been diverted to China while Nvidia announces it will retain ownership of Vera Rubin systems supplied to regional cloud providers and expand Fleet Intelligence location verification already covering more than 100,000 GPUs",
+      "audio": "the-token-zone-2026-12-13-sunday.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-11",
       "title": "Anthropic Slows Itself Down, and Nvidia Keeps the Keys",
       "date": "2026-12-11",
