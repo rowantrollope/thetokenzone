@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-14",
+      "title": "Twelve Proofs, a Day-Long Model, and a Game of Tetris",
+      "date": "2026-12-14",
+      "duration": "4:35",
+      "description": "OpenAI releases GPT-6.3 Astra with a persistent mode that can work for hours at the same API price; OpenAI publishes twelve new mathematics manuscripts on December 12 including a proposed proof of the extended Riemann hypothesis, with formal Lean files compiling in checks by Michael Rubinstein at Waterloo while experts still must confirm the coded statements match the original conjectures; Wikimedia says its hardware spending tripled to 13 million dollars on AI data center shortages and AI bot traffic; Nvidia Research introduces Nanolize, where coding agents rewrite libraries about 45 percent smaller with a separate testing agent; Tracebit plants Tetris and other classic games to distract AI hacking agents, which finished 21 percent fewer objectives and took 2.7 times as long; personalities: Anthropic surveys 490,074 users in 180 countries, 32 percent asking for safer AI and 27 percent for better access, and Dario Amodei says AI remains unpredictable while saying Anthropic has no model too dangerous to release.",
+      "audio": "the-token-zone-2026-12-14.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-13-sunday",
       "title": "Sunday Summary: The Chips Were Admitted, and Nvidia Decided to Keep Them",
       "date": "2026-12-13",
