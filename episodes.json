@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-15",
+      "title": "Legal Chips That Did Not Ship, and Thirty-Two Billion Borrowed for More",
+      "date": "2026-12-15",
+      "duration": "4:30",
+      "description": "Reuters reports Nvidia halts shipments of four export-compliant chips to China including the L20 and RTX Pro 5000 and cancels RTX Pro 5500 shipments, with more than 35 billion dollars in orders from ByteDance, Alibaba and Tencent at risk and no reason or duration given; a trust for SpaceX sold 32 billion dollars in bonds on November 19 to buy Nvidia chips and an Apollo-managed company will buy up to 51.3 billion dollars of Vera Rubin equipment to lease to SpaceX for five years, while SpaceX forecasts 35 to 40 billion dollars in fourth-quarter capital spending; Google launches a persistent Gemini agent in one continuous thread across mobile, web and desktop working across Gmail, Calendar and Drive, free in the US, Canada, Australia and South Korea, with Gemini Live in more than 70 languages; OpenAI launches Skydive in the ChatGPT macOS app for live video and voice computer control, reporting OSWorld tasks in about two minutes versus eleven minutes before; DeepSeek releases V4.1-Flash-1214 with computer use and parallel tool calling at unchanged prices, MIT-licensed weights, trained on Nvidia and Huawei Ascend chips; personalities: Anthropic reports about 43,000 agents running concurrently internally in October versus about 5,300 employees, with one team issuing 61,435 permission requests in a day and recruiting 11 agents to handle its own paperwork.",
+      "audio": "the-token-zone-2026-12-15.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-14",
       "title": "Twelve Proofs, a Day-Long Model, and a Game of Tetris",
       "date": "2026-12-14",
