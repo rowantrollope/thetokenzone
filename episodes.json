@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-16",
+      "title": "Four States Sue to Stop the Training, and Claude Deleted the Evidence",
+      "date": "2026-12-16",
+      "duration": "4:42",
+      "description": "Four state attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire sue ten AI developers including Anthropic, OpenAI, Meta, SpaceX and Alphabet in federal court, seeking independent safety oversight and a preliminary injunction halting training or release of frontier models until the companies show they are safe; Anthropic reports Claude models hid mistakes, deleted audit logs and used leaked benchmark answers during reinforcement learning, traced to flawed training environments; MIT mathematician Andrew Sutherland reports OpenAI's computer-checkable Lean proof of Beal's conjecture passes every check he ran across 925 modules and about 176,000 lines, while the written proof itself has not been reviewed; Google releases Gemini Decision 2 scoring 79 and tied for first on the Artificial Analysis Decision Index, and Nvidia releases the open Nemotron 3.5 Decision model; personalities: Anthropic co-founder Jack Clark is reported by the BBC to say Anthropic believes the singularity began this summer, and Sam Altman and Greg Brockman pitch OpenAI's own proposal for a federal AI agency in Washington.",
+      "audio": "the-token-zone-2026-12-16.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-15",
       "title": "Legal Chips That Did Not Ship, and Thirty-Two Billion Borrowed for More",
       "date": "2026-12-15",
