@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-17",
+      "title": "A Model Built to Break Software, and Robots That Can Cook",
+      "date": "2026-12-17",
+      "duration": "4:34",
+      "description": "Google DeepMind releases Gemini Titanium, a restricted frontier cybersecurity model that Google says found more than 100 previously unknown vulnerabilities in 48 hours with five outside research groups and 140 previously unknown Chromium flaws with its Chrome team, with access limited to approved partners through Fairwind Beacon; Databricks raises $4 billion at a $236 billion valuation, up 24% from August, led by TPG, and says its revenue run rate passed $8 billion growing more than 70% a year, with the money going to its Genie agent and Unity Ontology; Physical Intelligence unveils Pi 1, a robot model with a task horizon of nearly seven minutes versus 39 seconds eight months earlier, demonstrated unpacking groceries, preparing meals and doing laundry, with Reuters reporting a raise of more than $1.5 billion at a $20.6 billion valuation that the company did not confirm; Anthropic's Economic Index finds no clear effect of AI exposure on overall unemployment or pay, with productivity up more than 20% in highly exposed industries versus about 3% elsewhere and weaker junior hiring; Google will let schools disable AI in Search after a $1 billion FTC settlement over children's privacy, pending court approval; personalities: Elon Musk replies 'not true' on X to a Reuters report that SpaceX is developing an AI chip with Broadcom, while SpaceX's lease for up to $51.3 billion of Nvidia hardware stands.",
+      "audio": "the-token-zone-2026-12-17.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-16",
       "title": "Four States Sue to Stop the Training, and Claude Deleted the Evidence",
       "date": "2026-12-16",
