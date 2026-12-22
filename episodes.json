@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-22",
+      "title": "The House Votes Unanimously, and Claude Gets Stronger and Narrower",
+      "date": "2026-12-22",
+      "duration": "4:29",
+      "description": "The US House passes the Export Controls Modernization Act 331-0, sending AI chip export controls that would also require licences for remote cloud access to covered chips to President Trump, while Singapore appoints an inspector to examine Megaspeed and three other firms over alleged illicit chip movement; Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with the pretraining restriction now live and a new classifier sending most cryptography research to older models; OpenAI launches Voyager, a selective early-access programme starting with GPT-Ada for partners Epic, AMD and Shopify; Cambridge and Google Cloud researchers find one well-tuned agent generally matched or beat multi-agent systems at up to three times lower cost; personalities: Satya Nadella accuses AI labs of creating a cybersecurity crisis and cashing in, Sam Altman launches Daybreak for Cryptography, and Miles Brundage argues tiered access needs public criteria",
+      "audio": "the-token-zone-2026-12-22.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-21",
       "title": "The Agents Who Trained Their Daughter, and the Senate's Chip Bills",
       "date": "2026-12-21",
