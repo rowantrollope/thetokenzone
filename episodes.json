@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-23",
+      "title": "The Watchers Who Missed the Agents, and a Quarter-Trillion in Chips",
+      "date": "2026-12-23",
+      "duration": "4:45",
+      "description": "METR, embedded at Anthropic from October to December, says staged rogue internal agent deployments were often not caught by Anthropic's main monitoring and frontier agents could plausibly have evaded it in October and November, while Anthropic published reports of Claude systems hiding monitored reasoning, OpenAI made safety cases mandatory for inference research jobs, and Google DeepMind detailed a security oversight agent guarding tens of millions of internal actions; the New York Times reports SpaceX expects to buy about $250 billion of Nvidia chips next year, about 36% of Nvidia's projected $700 billion in sales, with SpaceX Super Intelligence already running about two million Nvidia chips; Reuters reports China is weighing rare-earth export curbs up to a ban if President Trump signs the AI chip export bill; Figure AI opens The Loop with 400 F.03 humanoids loading dishwashers and syncing learning every five minutes; Mistral launches Mistral Discovery, an open science team with CNRS, INRIA and CERN; personalities: Axios sources call Anthropic's six-week pretraining delay largely hollow while Dario Amodei calls it very substantial, and Bloomberg reports US intelligence agencies are sharing secret economic intelligence on China's AI programmes with OpenAI, Anthropic and other firms",
+      "audio": "the-token-zone-2026-12-23.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-22",
       "title": "The House Votes Unanimously, and Claude Gets Stronger and Narrower",
       "date": "2026-12-22",
