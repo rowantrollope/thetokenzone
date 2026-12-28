@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-28",
+      "title": "The Proof That Is Still Being Checked, and the Law No One Will Sign",
+      "date": "2026-12-28",
+      "duration": "4:27",
+      "description": "OpenAI claims its internal AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture, with 70 of 88 machine checks passed by Sunday and independent review still pending; President Trump says he will let the Export Controls Modernization Act become law without signing it on January 1, barring Blackwell-class chip licences to China; China begins the first reading of a broad 81-article AI law sorting AI by risk; Google blocks Gemini 4 Carbon and Neon from helping break widely used encryption; SK Hynix begins early mass production of HBM4E memory, 8-layer 32 GB at over 16 Gbps per pin and over 20 percent better efficiency; Mistral confirms an intruder reached its coding agent workspaces in early November; OpenMOSS releases a 27 billion parameter open robot-arm model; personalities: Satya Nadella says AI should be judged by whether it improves lives now, and Elon Musk's promised post-Christmas Grok 4.8 test version had not appeared by Monday morning",
+      "audio": "the-token-zone-2026-12-28.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-27-sunday",
       "title": "Sunday Summary: The Regulator Who Was Told the Law Was Already There",
       "date": "2026-12-27",
