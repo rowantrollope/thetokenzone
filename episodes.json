@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-29",
+      "title": "OpenAI Misses Its Target, and Seven Researchers Swear to It",
+      "date": "2026-12-29",
+      "duration": "4:46",
+      "description": "The Financial Times reports OpenAI missed its internal fourth-quarter revenue targets, with annualised revenue flat at about 50 billion dollars and cash burn of 13.5 billion dollars in the latest quarter, unconfirmed by OpenAI ahead of a planned 2027 listing; Reuters reports seven researchers filed sworn declarations in a four-state lawsuit alleging OpenAI, Anthropic and Meta waived safety reviews and backtracked on commitments, which OpenAI and Anthropic dispute; Anthropic discloses its Claude Desktop Umber Finch test collected device identifiers on fewer than 10 percent of accounts from December 15 to 27 and says it has removed the module and is deleting the data; Singapore charges Megaspeed International over the alleged illegal transfer of 576 Nvidia-chip servers worth about 162 million dollars; AWS previews Bedrock Managed Agents for OpenAI, running the Codex agent loop on Bedrock; personalities: Elon Musk says SpaceX pays standard Nvidia prices and disputes preferential discounts but not the projected 250 billion dollar total, and Hugging Face chief Clement Delangue opposes Senator Elizabeth Warren call for a Justice Department review of Nvidia 12.93 billion dollar acquisition of Hugging Face",
+      "audio": "the-token-zone-2026-12-29.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-28",
       "title": "The Proof That Is Still Being Checked, and the Law No One Will Sign",
       "date": "2026-12-28",
