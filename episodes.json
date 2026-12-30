@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-30",
+      "title": "Google's Gemini Code Walks Out at Christmas, and Its Chips Come for Nvidia",
+      "date": "2026-12-30",
+      "duration": "4:38",
+      "description": "Google confirms an attacker using a compromised employee credential copied Gemini 4 Hydrogen and Carbon code from a standalone cloud testing environment on December 24-25, with no sign of tampering or access to customer or training data; Reuters reports Google expects its TPU output to roughly match Nvidia's in 2027 and Meta has agreed to lease most of Crux AI's 2027 TPU capacity; The Information reports Oracle arranged up to 15.7 billion dollars in loans from Broadcom to buy OpenAI's custom Jalapeno chips; SpaceX acquires xAI at a 250 billion dollar valuation as xAI trains a 3.6 trillion parameter model on about 220,000 GB300 GPUs; Anthropic apologises for the Umber Finch device check, confirms similar code was in its iOS and Android apps, and says the data is being deleted; personalities: Elon Musk, Sam Altman, Dario Amodei, Sundar Pichai and Mark Zuckerberg are set to testify before the House Energy and Commerce Committee on February 9, and Meta AI chief Alexandr Wang apologises for leaked remarks reported by the New York Times",
+      "audio": "the-token-zone-2026-12-30.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-29",
       "title": "OpenAI Misses Its Target, and Seven Researchers Swear to It",
       "date": "2026-12-29",
