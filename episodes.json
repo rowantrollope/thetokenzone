@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2026-12-31",
+      "title": "SpaceX Trained Grok on Claude, and Anthropic Cut the Cord",
+      "date": "2026-12-31",
+      "duration": "4:26",
+      "description": "The New York Times reports SpaceX engineers used Anthropic's Claude for more than a year to help train Grok, with a coding project collecting about 100,000 examples before Anthropic complained and SpaceX disabled access in November, Tesla regaining access while Grok staff stayed cut off and Anthropic winning audit rights; Reuters reports Anthropic stopped hacking attempts similar to the Google Christmas breach with no code, data or weights taken, and Dario Amodei makes security the top 2027 priority; OpenAI hardware chief Richard Ho tells Semafor he would not rule out building OpenAI's own chip fab, with no plan announced and an Ohio data centre planned for 2028; Xiaomi releases Xiaomi-Robotics-2, which ran two factory robots for 20 straight hours folding 3,294 bins; Alibaba releases Qwen-Image-3.5 and Qwen-Audio-4; Elon Musk opens Grok 5 to select outside users with no API or release date, and Helen Toner presses Google on whether Gemini weights were stolen",
+      "audio": "the-token-zone-2026-12-31.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-30",
       "title": "Google's Gemini Code Walks Out at Christmas, and Its Chips Come for Nvidia",
       "date": "2026-12-30",
