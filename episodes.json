@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "slug": "the-token-zone-2027-01-01",
+      "title": "The Titles They Sent, and the Code They Uploaded",
+      "date": "2027-01-01",
+      "duration": "4:28",
+      "description": "Anthropic admits it sent Claude chat titles, and in limited cases phone location data, to fraud vendor Sift from June 2024 to December 2026, its second privacy disclosure in a week after the Umber Finch device checks now facing two lawsuits; OpenAI confirms a bug introduced in June made its Codex desktop app send users' code changes to its servers even with analytics and training off, now disabled; Grok 5 opens in closed beta, scored 60 by Artificial Analysis, at 2 dollars per million input tokens list price halved in beta; Google doubles Gemini 3.8 Flash and 3.6 Flash prices on January 1 to 1.50 dollars input and 7.50 dollars output per million tokens, with a Gemini 4 cache-write fee on January 12; River AI releases open-weight River-1-Base, 2.66 trillion parameters with 52.8 billion active and a 1 million token context, which it says four people built in about 60 days; Tesla shows Optimus version 3 kicking a ball, carrying a sofa and sorting groceries in an edited video; personalities: Anthropic engineering head Rahul Patil apologises for two privacy incidents and promises supplier audits, and Apple wins a court order forcing OpenAI and hardware chief Tang Tan to produce trade-secret documents by January 4",
+      "audio": "the-token-zone-2027-01-01.mp3"
+    },
+    {
       "slug": "the-token-zone-2026-12-31",
       "title": "SpaceX Trained Grok on Claude, and Anthropic Cut the Cord",
       "date": "2026-12-31",
